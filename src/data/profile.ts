@@ -9,18 +9,18 @@ export type LinkItem = {
 export type ProfileData = {
   name: string;
   bio: string;
-  /** public/ 기준 경로 */
+  /** public/ 기준 경로 또는 외부 이미지 URL */
   image: string;
 };
 
 export const profile: ProfileData = {
-  name: "김클로",
-  bio: "최강 바이브코더",
-  image: "/profile.svg",
+  name: "김개발",
+  bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
+  image: "https://placehold.co/150x150/orange/white",
 };
 
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com" },
-  { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
-  { id: "blog", title: "Blog", url: "https://example.com" },
+  { id: "github", title: "깃허브", url: "https://github.com/dlaghdms" },
+  { id: "instagram", title: "인스타", url: "https://www.instagram.com/cdmsgh/" },
+  { id: "email", title: "이메일", url: "mailto:choieunho0529@naver.com" },
 ];

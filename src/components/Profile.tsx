@@ -10,10 +10,11 @@ export default function Profile({ name, bio, image }: ProfileData) {
         width={144}
         height={144}
         priority
-        className="size-36 rounded-full object-cover"
+        unoptimized
+        className="size-36 rounded-full border-4 border-white/90 object-cover shadow-photo"
       />
-      <h1 className="mt-6 text-2xl font-bold">{name}</h1>
-      <p className="mt-2 text-zinc-600 dark:text-zinc-400">{bio}</p>
+      <h1 className="mt-7 text-[1.75rem] leading-tight font-bold tracking-tight">{name}</h1>
+      <p className="mt-3 text-[0.9375rem] leading-relaxed text-balance break-keep text-muted">{bio}</p>
     </header>
   );
 }
